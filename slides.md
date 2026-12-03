@@ -13,7 +13,7 @@ transition: slide-left
   <img src="/logo-buzzi.png" class="h-20 mb-6 rounded-xl bg-white p-2" />
   <div class='text-s'>Prof. Matteo Gemignani - Preparazione all Olimpiadi di Informatica - 04/12/2026</div>
   <div class="text-xs opacity-60 mt-2">
-    © 2026 Matteo Cognome. Materiale a uso esclusivamente didattico.
+    © 2026 Matteo Gemignani. Materiale a uso esclusivamente didattico.
     Vietata la riproduzione o la diffusione per altri scopi senza autorizzazione dell'autore.
     <br>Slide realizzate con il supporto di Claude (Anthropic), assistente di intelligenza artificiale. Contenuti verificati dall'autore.
   </div>
@@ -27,7 +27,7 @@ class: centrata
 
 <Definizione titolo="Trasparenza" class="max-w-180">
 
-Queste slide sono state progettate e scritte da **Matteo Cognome** con il supporto di **Claude** (Anthropic), un assistente basato sull'intelligenza artificiale.
+Queste slide sono state progettate e scritte da **Matteo Gemignani** con il supporto di **Claude** (Anthropic), un assistente basato sull'intelligenza artificiale.
 
 - l'**IA** ha aiutato a scrivere il codice di slide, animazioni e componenti
 - l'**autore** ha deciso contenuti, struttura e percorso della lezione, e ha **verificato** ogni definizione, esempio e soluzione
@@ -2767,7 +2767,7 @@ Vi aspetto su <b>training.olinfo.it</b> 🚀
 
 <div class="absolute bottom-8 left-14 right-14">
   <div class="text-xs opacity-60">
-    © 2026 Matteo Cognome. Materiale a uso esclusivamente didattico.
+    © 2026 Matteo Gemignani. Materiale a uso esclusivamente didattico.
     Vietata la riproduzione o la diffusione per altri scopi senza autorizzazione dell'autore.
     <br>Slide realizzate con il supporto di Claude (Anthropic), assistente di intelligenza artificiale. Contenuti verificati dall'autore.
   </div>
