@@ -1,0 +1,54 @@
+/* ===== Palette Buzzi ===== */
+:root {
+  --buzzi-scuro:  #002e23;
+  --buzzi-medio:  #004b3a;
+  --buzzi:        #02ad85;  /* colore base */
+  --buzzi-chiaro: #66b1a0;
+  --buzzi-tenue:  #b2d8cf;
+  --buzzi-testo:  #e6f2ef;
+  --strong:       #f15728;  /* per evidenziare (es. definizioni) */
+  --buzzi-def:    #002e23;  /* per definizioni */
+  --accento:      #c75b39;  /* per evidenziare (es. l'arrivo) */
+  --ondata-1:     #bfe6d8;   /* verde menta */
+  --ondata-2:     #ffe3a8;   /* giallo caldo */
+  --ondata-3:     #f8c9b5;   /* salmone */
+}
+/* ===== Tutte le slide ===== */
+.slidev-layout {
+  color:var(--buzzi-testo);
+}
+.slidev-layout h1 {
+    color: var(--buzzi);
+    font-variant: small-caps;
+    font-weight: bold;
+    font-size: 3.5rem;
+
+}
+.slidev-layout h2,
+.slidev-layout h3     { color: var(--buzzi-medio); }
+.slidev-layout strong { color: var(--strong) !important; }
+.slidev-layout a      { color: var(--accento); }
+
+
+.slidev-layout.copertina {
+    color: #ECEFF4;
+    place-content: center;
+    height: 100%;
+}
+
+.copertina h1 {
+  font-size: 6rem;
+}
+
+.copertina h2 {
+  color: var(--buzzi-tenue);
+}
+
+/* ===== Slide con contenuto centrato ===== */
+.slidev-layout.centrata {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  height: 100%;
+  
+}
