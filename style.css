@@ -12,10 +12,13 @@
   --ondata-1:     #bfe6d8;   /* verde menta */
   --ondata-2:     #ffe3a8;   /* giallo caldo */
   --ondata-3:     #f8c9b5;   /* salmone */
+  --sfondo-slide: #2e3440;   /* ← metti qui il tuo colore esadecimale */
 }
 /* ===== Tutte le slide ===== */
 .slidev-layout {
   color:var(--buzzi-testo);
+  background: var(--sfondo-slide) !important;
+
 }
 .slidev-layout h1 {
     color: var(--buzzi);
